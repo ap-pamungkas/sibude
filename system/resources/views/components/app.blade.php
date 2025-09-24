@@ -31,7 +31,11 @@
     <link rel="shortcut icon" href="{{ url('public/admin') }}/assets/images/favicon.png" />
 </head>
 
+<<<<<<< HEAD
 <body class="sidebar-light">
+=======
+<body>
+>>>>>>> ff1fd24ddf6f4ef69f08821fd3e9f5ccc3755e24
     <div class="container-scroller">
         <!-- partial:partials/_navbar.html -->
 

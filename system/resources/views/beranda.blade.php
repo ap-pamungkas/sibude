@@ -203,8 +203,26 @@
                 </div>
             </div>
 
+<<<<<<< HEAD
 
              <!-- Monitoring Stok -->
+=======
+            <!-- Top Barang -->
+            <div class="chart-card">
+                <h3 class="chart-title">
+                    <i class="fas fa-trophy"></i>
+                    Top 5 Produk Terlaris
+                </h3>
+                <div class="chart-container">
+                    <canvas id="chartTopBarang"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Charts -->
+        <div class="bottom-charts">
+            <!-- Monitoring Stok -->
+>>>>>>> ff1fd24ddf6f4ef69f08821fd3e9f5ccc3755e24
             <div class="chart-card">
                 <h3 class="chart-title">
                     <i class="fas fa-exclamation-triangle"></i>
@@ -226,8 +244,11 @@
                 </div>
             </div>
         </div>
+<<<<<<< HEAD
 
 
+=======
+>>>>>>> ff1fd24ddf6f4ef69f08821fd3e9f5ccc3755e24
     </div>
 
     <script>
@@ -305,6 +326,39 @@
             }
         });
 
+<<<<<<< HEAD
+=======
+        // Chart Top Barang
+        const ctxTop = document.getElementById('chartTopBarang').getContext('2d');
+        new Chart(ctxTop, {
+            type: 'doughnut',
+            data: {
+                labels: labelTopBarang,
+                datasets: [{
+                    data: dataTopBarang,
+                    backgroundColor: colorTopBarang,
+                    borderWidth: 0,
+                    hoverOffset: 10
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                            padding: 20,
+                            usePointStyle: true,
+                            font: {
+                                size: 12
+                            }
+                        }
+                    }
+                }
+            }
+        });
+>>>>>>> ff1fd24ddf6f4ef69f08821fd3e9f5ccc3755e24
 
         // Chart Stok Barang
         const ctxStok = document.getElementById('chartStokBarang').getContext('2d');

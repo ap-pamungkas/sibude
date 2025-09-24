@@ -11,16 +11,25 @@
             </div>
         </div>
         <div class="card-body">
+<<<<<<< HEAD
             <div class="table-responsive">
+=======
+            <div class="table-reponsive">
+>>>>>>> ff1fd24ddf6f4ef69f08821fd3e9f5ccc3755e24
                 <table class="table table-bordered" id="table">
                     <thead>
                         <tr>
                             <th>No</th>
                             <th>Nama Barang</th>
+<<<<<<< HEAD
                             <th>Harga Beli</th>
                             <th>Harga Jual</th>
                             <th>Stok</th>
                             <th>Nilai Stok</th>
+=======
+                            <th>Harga</th>
+                            <th>Stok</th>
+>>>>>>> ff1fd24ddf6f4ef69f08821fd3e9f5ccc3755e24
                             <th>Tanggal Masuk</th>
                             <th>Aksi</th>
                         </tr>
@@ -30,10 +39,15 @@
                             <tr>
                                 <td>{{ $loop->iteration }}</td>
                                 <td>{{ $barang->nama_barang }}</td>
+<<<<<<< HEAD
                                 <td>Rp {{ number_format($barang->harga_beli, 0, ',', '.') }}</td>
                                 <td>Rp {{ number_format($barang->harga_jual, 0, ',', '.') }}</td>
                                 <td>{{ $barang->stok }}</td>
                                 <td>Rp {{ number_format($barang->total, 0, ',', '.') }}</td>
+=======
+                                <td>Rp {{ number_format($barang->harga, 0, ',', '.') }}</td>
+                                <td>{{ $barang->stok }}</td>
+>>>>>>> ff1fd24ddf6f4ef69f08821fd3e9f5ccc3755e24
                                 <td>{{ \Carbon\Carbon::parse($barang->tanggal_masuk)->translatedFormat('d F Y') }}</td>
                                 <td>
                                     <a href="{{ route('barang.show', $barang->id) }}" class="btn btn-info btn-sm">

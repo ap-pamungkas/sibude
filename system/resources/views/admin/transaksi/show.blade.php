@@ -1,7 +1,11 @@
 <x-app>
     <div class="container mt-4">
         <div class="card shadow-sm">
+<<<<<<< HEAD
             <div class="card-header  text-white">
+=======
+            <div class="card-header bg-primary text-white">
+>>>>>>> ff1fd24ddf6f4ef69f08821fd3e9f5ccc3755e24
                 <div class="card-title p-0 mb-0 d-flex justify-content-between align-items-center">
                     <h1 class="h4 mb-0">Detail Transaksi</h1>
                     <a href="{{ route('transaksi.index') }}" class="btn btn-light btn-sm">

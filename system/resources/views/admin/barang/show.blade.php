@@ -17,12 +17,17 @@
                             <p class="form-control-plaintext">{{ $barang->nama_barang }}</p>
                         </div>
                         <div class="mb-3">
+<<<<<<< HEAD
                             <label class="form-label fw-bold">Harga Beli</label>
                             <p class="form-control-plaintext">Rp {{ number_format($barang->harga_beli, 0, ',', '.') }}</p>
                         </div>
                         <div class="mb-3">
                             <label class="form-label fw-bold">Harga Jual</label>
                             <p class="form-control-plaintext">Rp {{ number_format($barang->harga_jual, 0, ',', '.') }}</p>
+=======
+                            <label class="form-label fw-bold">Harga</label>
+                            <p class="form-control-plaintext">Rp {{ number_format($barang->harga, 0, ',', '.') }}</p>
+>>>>>>> ff1fd24ddf6f4ef69f08821fd3e9f5ccc3755e24
                         </div>
                     </div>
                     <div class="col-md-6">
@@ -31,6 +36,7 @@
                             <p class="form-control-plaintext">{{ $barang->stok }}</p>
                         </div>
                         <div class="mb-3">
+<<<<<<< HEAD
                             <label class="form-label fw-bold">Total Nilai Barang</label>
                             <p class="form-control-plaintext">Rp {{ number_format($barang->total, 0, ',', '.') }}</p>
                         </div>
@@ -39,6 +45,10 @@
                             <p class="form-control-plaintext">
                                 {{ \Carbon\Carbon::parse($barang->tanggal_masuk)->translatedFormat('d F Y') }}
                             </p>
+=======
+                            <label class="form-label fw-bold">Tanggal Masuk</label>
+                            <p class="form-control-plaintext">{{ \Carbon\Carbon::parse($barang->tanggal_masuk)->translatedFormat('d F Y') }}</p>
+>>>>>>> ff1fd24ddf6f4ef69f08821fd3e9f5ccc3755e24
                         </div>
                     </div>
                 </div>

@@ -1,7 +1,13 @@
       <nav class="navbar default-layout-navbar col-lg-12 col-12 p-0 fixed-top d-flex flex-row">
+<<<<<<< HEAD
         <div class="text-center bg-white navbar-brand-wrapper d-flex align-items-center justify-content-center">
           <a class="navbar-brand brand-logo text-dark" href="{{ route('beranda') }}">SIBUDE</a>
           <a class="navbar-brand brand-logo-mini  text-dark"  style="font-size: 10px !important" href="{{ route('beranda') }}">SIBUDE</a>
+=======
+        <div class="text-center navbar-brand-wrapper d-flex align-items-center justify-content-center">
+          <a class="navbar-brand brand-logo text-success" href="{{ route('beranda') }}">SIBUDE</a>
+          <a class="navbar-brand brand-logo-mini text-success"  style="font-size: 10px !important" href="{{ route('beranda') }}">SIBUDE</a>
+>>>>>>> ff1fd24ddf6f4ef69f08821fd3e9f5ccc3755e24
         </div>
         <div class="navbar-menu-wrapper d-flex align-items-stretch">
           <button class="navbar-toggler navbar-toggler align-self-center" type="button" data-toggle="minimize">

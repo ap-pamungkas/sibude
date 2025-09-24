@@ -18,6 +18,7 @@
                             @enderror
                         </div>
                         <div class="mb-3">
+<<<<<<< HEAD
                             <label for="harga_beli" class="form-label">Harga Beli</label>
                             <input required type="number" class="form-control @error('harga_beli') is-invalid @enderror" id="harga_beli" name="harga_beli" value="{{ old('harga_beli') }}">
                             @error('harga_beli')
@@ -28,6 +29,11 @@
                             <label for="harga_jual" class="form-label">Harga Jual</label>
                             <input required type="number" class="form-control @error('harga_jual') is-invalid @enderror" id="harga_jual" name="harga_jual" value="{{ old('harga_jual') }}">
                             @error('harga_jual')
+=======
+                            <label for="harga" class="form-label">Harga</label>
+                            <input required type="number" class="form-control @error('harga') is-invalid @enderror" id="harga" name="harga" value="{{ old('harga') }}">
+                            @error('harga')
+>>>>>>> ff1fd24ddf6f4ef69f08821fd3e9f5ccc3755e24
                                 <div class="invalid-feedback">{{ $message }}</div>
                             @enderror
                         </div>

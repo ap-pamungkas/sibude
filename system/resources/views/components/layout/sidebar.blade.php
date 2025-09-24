@@ -1,4 +1,8 @@
+<<<<<<< HEAD
         <nav class="sidebar sidebar-offcanvas shadow-sm" id="sidebar">
+=======
+        <nav class="sidebar sidebar-offcanvas" id="sidebar">
+>>>>>>> ff1fd24ddf6f4ef69f08821fd3e9f5ccc3755e24
           <ul class="nav">
 
             <li class="nav-item">
